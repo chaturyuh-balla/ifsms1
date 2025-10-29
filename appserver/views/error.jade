@@ -1,0 +1,10 @@
+extends layout
+
+block content
+  h1 Error Occurred
+  if message
+    h2= message
+  if error && error.status
+    h3 Status: #{error.status}
+  if error && error.stack
+    pre #{error.stack}

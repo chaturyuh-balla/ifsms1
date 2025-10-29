@@ -1,0 +1,26 @@
+extends layout
+
+block content
+  .container.bg-white.p-5.rounded.shadow-lg.col-md-6.mt-5
+    h2.text-center.mb-4.text-success #{role} Sign In
+    form(action='/signin', method='post')
+      input(type='hidden', name='role', value=role)
+
+
+      .mb-3
+        label.form-label(for='name') Name
+        input.form-control(type='text', name='name', placeholder='Enter your name', required)
+      .mb-3
+        label.form-label(for='phone') Phone Number
+        input.form-control(type='tel', name='phone', placeholder='Enter phone number', required)
+      .mb-3
+        label.form-label(for='email') Email
+        input.form-control(type='email', name='email', placeholder='Enter your email', required)
+      .mb-3
+        label.form-label(for='address') Address
+        textarea.form-control(name='address', rows='2', placeholder='Enter address', required)
+      button.btn.btn-success.w-100(type='submit') Sign In
+    footer.mt-4
+      p.text-center.text-muted
+        | Return to 
+        a(href='/', class='text-success text-decoration-none fw-bold') Home

@@ -1,0 +1,39 @@
+doctype html
+html
+  head
+    meta(name='viewport', content='width=device-width, initial-scale=1.0')
+    title #{typeof title !== 'undefined' ? title : 'IFSMS'}
+    link(href='https://fonts.googleapis.com/css2?family=Pacifico&display=swap', rel='stylesheet')
+    link(rel='stylesheet', href='/bootstrap/css/bootstrap.min.css')
+    link(rel='stylesheet', href='/stylesheets/style.css')
+  body
+    // NAVBAR START
+    nav.navbar.navbar-expand-lg.navbar-dark(style='background-color:#2e7d32')
+      .container-fluid
+        a.navbar-brand(href='/')
+          span(style='font-family: Pacifico, cursive; font-size:1.5rem;') IFSMS
+        button.navbar-toggler(type='button', data-bs-toggle='collapse', data-bs-target='#navbarNav')
+          span.navbar-toggler-icon
+        #navbarNav.collapse.navbar-collapse
+          ul.navbar-nav.ms-auto
+            li.nav-item
+              a.nav-link(href='/') Home
+            li.nav-item
+              a.nav-link(href='/about') About
+            li.nav-item
+              a.nav-link(href='/contact') Contact
+            li.nav-item
+              a.nav-link(href='/') Logout
+    // NAVBAR END
+
+    // MAIN CONTENT AREA
+    .container.mt-5
+      block content
+
+    // FOOTER
+    footer.text-center.mt-5
+      small &copy;@ifsms.com copy rights 2025
+
+    // SCRIPTS
+    script(src='/javascripts/jquery-1.11.1.min.js') 
+    script(src='/javascripts/jquery-1.11.1.min.js')

@@ -1,0 +1,80 @@
+/* ---------- GLOBAL STYLES ---------- */
+body {
+  background: linear-gradient(to right, #a8e6cf, #dcedc1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #2e7d32;
+  margin: 0;
+  padding: 0;
+}
+
+/* ---------- CONTAINER ---------- */
+.container {
+  margin-top: 80px;
+}
+
+/* ---------- HEADINGS ---------- */
+h1, h2, h3 {
+  font-weight: bold;
+  color: #2e7d32;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+/* ---------- MAIN TITLE (IFSMS) ---------- */
+h1.text-success {
+  font-family: 'Pacifico', cursive;
+  font-size: 3rem;
+  color: #2e7d32;
+  letter-spacing: 2px;
+  text-shadow: 2px 3px 5px rgba(0, 0, 0, 0.25);
+}
+
+/* ---------- BUTTONS ---------- */
+.btn {
+  font-size: 18px;
+  padding: 12px 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.15);
+  transition: all 0.2s ease-in-out;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 8px rgba(0,0,0,0.25);
+}
+
+/* ---------- WHITE CARD BOX ---------- */
+.bg-white {
+  background-color: #ffffff !important;
+  border-radius: 15px;
+  padding: 40px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+/* ---------- INPUT FIELDS ---------- */
+.form-control {
+  border-radius: 10px;
+  border: 1px solid #81c784;
+}
+
+.form-control:focus {
+  border-color: #388e3c;
+  box-shadow: 0 0 4px #81c784;
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+  text-align: center;
+  color: #33691e;
+  margin-top: 60px;
+  font-size: 14px;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 768px) {
+  .bg-white {
+    padding: 25px;
+  }
+  .btn {
+    font-size: 16px;
+  }
+}
